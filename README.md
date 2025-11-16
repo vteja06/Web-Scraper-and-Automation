@@ -104,7 +104,7 @@ main.py
 
 📸 Screenshots
 
-(Add images later using this format)
+
 
 ![Automation Example](images/automation.png)
 
@@ -137,10 +137,9 @@ This project is open-source. You can use it freely for learning or development.
 
 Your README.md is complete and GitHub-ready.
 
-If you want, I can now create:
+
 
 📌 requirements.txt
 📌 main.py
 📌 Upload-to-GitHub steps
 
-Just tell me → “Give me requirements.txt”
